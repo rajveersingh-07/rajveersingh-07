@@ -1,38 +1,36 @@
-# 👋 Hii, I'm Rajveer Singh!
+# 👋 Hi, I'm Rajveer Singh!
 
-🎓 B.Tech CSE (Cloud Computing) Student @ SRM IST, NCR Campus  
-🌩️ Aspiring Cloud Engineer | Python Learner | Linux Enthusiast  
+🎓 B.Tech CSE Student @ SRM IST, NCR Campus  
+💻 Learning programming & building my fundamentals step-by-step  
 
 ---
 
 ## 🌟 About Me
-- 🔭 Currently learning **C Programming** and **Python (Numpy + Pandas)**  
-- 🌱 Exploring **Linux & Git/GitHub** to build strong fundamentals    
+- 🔭 Currently working on **C** and **Python** practice programs  
+- 📚 Improving my understanding of coding logic and problem-solving  
 - 📫 Reach me at **7rajveer2025@gmail.com**  
 - ⚡ Fun fact: Coding bugs were NOT named after an actual bug 😄
 
 ---
 
-## 🧰 Tech Stack (Beginner–Intermediate)
-**Languages:**  
+## 🧰 Tech Stack (Basics Completed)
 <img src="https://skillicons.dev/icons?i=c,python,html,css" />
 
-**Tools & Platforms:**  
-<img src="https://skillicons.dev/icons?i=git,github,linux,vscode" />
+---
+
+## 📘 Currently Learning / Improving
+- Python basics → automation and small scripts  
+- Linux commands & terminal usage  
+- Git & GitHub workflow  
+- Basic web development  
+- Data Structures (beginner level soon)
 
 ---
 
-## 📘 Currently Learning
-- 🐍 Python Automation  
-- 🐧 Linux Commands & Shell Basics  
-- 🧠 Data Structures (Soon)
-
----
-
-## 🚀 Projects (More Coming Soon!)
-- 📂 C Programming Practice  
-- 🤖 Python Mini Automation Scripts  
-- 🌐 Personal Portfolio Website (in progress)
+## 🚀 Projects (Updating Soon)
+- C programming practice codes  
+- Python mini scripts  
+- Simple web pages (HTML/CSS)  
 
 ---
 
@@ -41,9 +39,4 @@
 
 ---
 
-## 🔗 Connect with Me
-- ✉️ Email: **7rajveer2025@gmail.com**
-
----
-
-⭐ *Thanks for visiting! More projects coming as I progress through my cloud engineering journey 🚀*
+⭐ *Thanks for visiting! Learning and improving little by little every day.*  
